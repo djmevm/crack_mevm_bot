@@ -1,0 +1,42 @@
+# ============================================================
+# REQUIREMENTS - Crack MEVM Soluciones Informáticas
+# Dependencias del chatbot Rasa
+# ============================================================
+
+# Rasa Open Source - Framework principal
+rasa==3.6.0
+
+# Rasa SDK - Para actions personalizadas (si se necesitan en el futuro)
+rasa-sdk==3.6.0
+
+# TensorFlow - Motor de ML
+# tensorflow==2.12.0
+
+# Scikit-learn - Algoritmos de ML
+# scikit-learn==1.2.0
+
+# Spacy - Procesamiento de lenguaje natural (opcional)
+# spacy>=3.4.0
+
+# Modelo de español para Spacy (opcional)
+# https://github.com/explosion/spacy-models/releases/download/es_core_news_md-3.4.0/es_core_news_md-3.4.0-py3-none-any.whl
+
+# ============================================================
+# NOTAS DE INSTALACIÓN
+# ============================================================
+# 
+# 1. Instalar Rasa:
+#    pip install rasa==3.6.0
+#
+# 2. Verificar instalación:
+#    rasa --version
+#
+# 3. Para instalar Spacy y modelo en español (opcional):
+#    pip install spacy
+#    python -m spacy download es_core_news_md
+#
+# 4. Si hay problemas de compatibilidad:
+#    pip install --upgrade pip
+#    pip install rasa
+#
+# ============================================================

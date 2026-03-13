@@ -1,0 +1,93 @@
+═══════════════════════════════════════════════════════════════════════════
+  INSTRUCCIONES PARA EJECUTAR EL CHATBOT CON GUARDADO EN EXCEL
+═══════════════════════════════════════════════════════════════════════════
+
+📋 REQUISITOS PREVIOS:
+--------------------
+1. Tener Python instalado
+2. Tener el entorno virtual activado
+3. Instalar la librería openpyxl para Excel:
+   
+   .\venv\Scripts\Activate.ps1
+   pip install openpyxl
+
+
+🚀 PASOS PARA EJECUTAR EL CHATBOT:
+----------------------------------
+
+PASO 1: Abrir DOS terminales (PowerShell o CMD)
+
+PASO 2: En la PRIMERA TERMINAL, ejecutar el servidor de acciones:
+   
+   cd chatbot_crackmevm
+   .\venv\Scripts\Activate.ps1
+   rasa run actions
+
+   ⚠️ IMPORTANTE: Dejar esta terminal abierta y corriendo
+
+PASO 3: En la SEGUNDA TERMINAL, ejecutar el servidor Rasa:
+   
+   cd chatbot_crackmevm
+   .\venv\Scripts\Activate.ps1
+   rasa run --enable-api --cors "*" --model models/20260313-004914-maximum-emboss.tar.gz
+
+   ⚠️ IMPORTANTE: Dejar esta terminal abierta y corriendo
+
+PASO 4: Abrir el archivo index.html en tu navegador
+   
+   - Ubicación: chatbot_crackmevm/index.html
+   - Doble clic para abrir en el navegador
+
+
+📊 ARCHIVO DE EXCEL:
+-------------------
+- El archivo "historial_citas.xlsx" se creará automáticamente en la carpeta:
+  chatbot_crackmevm/
+  
+- Cada vez que se complete una cita exitosamente, se guardará:
+  ✓ Fecha de registro
+  ✓ Hora de registro
+  ✓ Nombre del cliente/empresa
+  ✓ Servicio solicitado
+  ✓ Fecha de la cita
+  ✓ Hora de la cita
+  ✓ Teléfono
+  ✓ Especificación del problema
+
+- El chatbot se reiniciará automáticamente después de cada cita para agendar la siguiente
+
+
+🔄 FLUJO DEL CHATBOT:
+--------------------
+1. Usuario saluda
+2. Chatbot solicita NOMBRE del cliente/empresa
+3. Chatbot solicita SERVICIO
+4. Chatbot solicita FECHA
+5. Chatbot solicita HORA
+6. Chatbot solicita TELÉFONO
+7. Chatbot solicita ESPECIFICACIÓN
+8. ✅ Cita confirmada y guardada en Excel
+9. 🔄 Chatbot se reinicia automáticamente para la siguiente cita
+
+
+💡 CONSEJOS:
+-----------
+- Si cierras las terminales, el chatbot dejará de funcionar
+- Puedes abrir el archivo Excel mientras el chatbot está corriendo
+- El archivo Excel se actualiza en tiempo real
+- Si cancelas una cita, NO se guarda en Excel
+
+
+🛠️ SOLUCIÓN DE PROBLEMAS:
+-------------------------
+❌ Error: "No module named 'openpyxl'"
+   Solución: pip install openpyxl
+
+❌ Error: "Connection refused" en el navegador
+   Solución: Verifica que ambas terminales estén corriendo
+
+❌ Error: "action_save_appointment not found"
+   Solución: Verifica que el servidor de acciones esté corriendo (Terminal 1)
+
+
+═══════════════════════════════════════════════════════════════════════════

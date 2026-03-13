@@ -1,0 +1,79 @@
+========================================
+CHATBOT CRACK MEVM - INSTRUCCIONES
+========================================
+
+PASO 1: INSTALAR RASA
+----------------------
+Abre PowerShell o CMD y ejecuta:
+
+pip install rasa
+
+Espera a que termine (2-3 minutos)
+
+
+PASO 2: ENTRENAR EL MODELO
+---------------------------
+En PowerShell o CMD, navega a la carpeta:
+
+cd chatbot_crackmevm
+
+Luego entrena el modelo:
+
+rasa train
+
+Espera a que termine (2-3 minutos)
+
+
+PASO 3: INICIAR EL CHATBOT
+---------------------------
+Ejecuta:
+
+rasa run --enable-api --cors "*" --port 5005
+
+Deja esta ventana abierta
+
+
+PASO 4: ABRIR LA INTERFAZ WEB
+------------------------------
+Haz doble clic en el archivo:
+
+index.html
+
+Se abrirá en tu navegador
+
+
+========================================
+PROBAR EL CHATBOT
+========================================
+
+Escribe en el chat:
+- "Hola"
+- "Quiero agendar un servicio"
+- "Mantenimiento"
+- "Mañana"
+- "10 de la mañana"
+- "3102456461"
+- "Mi laptop está muy lenta"
+
+
+========================================
+PROBLEMAS COMUNES
+========================================
+
+1. "rasa no se reconoce"
+   Solución: Ejecuta "pip install rasa"
+
+2. El chatbot no responde
+   Solución: Espera 10 segundos y recarga la página (F5)
+
+3. Error al entrenar
+   Solución: Elimina la carpeta "models" y entrena de nuevo
+
+
+========================================
+CONTACTO
+========================================
+
+Crack MEVM Soluciones Informáticas
+Teléfono: 310 2456 461
+Email: djmevm@ingenieros.com
